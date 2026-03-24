@@ -1,4 +1,10 @@
 .west/
+bootloader/
 build/
-zephyr/*
+modules/
+nrf/
+nrfxlib/
+test/
+tools/
+zephyr/
 *.zip
